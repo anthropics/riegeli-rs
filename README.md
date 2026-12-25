@@ -54,3 +54,6 @@ copy across the boundary, making it lower than native C++ performance.
 ## License
 
 Apache-2.0
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-M1 -->
